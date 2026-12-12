@@ -224,7 +224,7 @@
         done(); m.textContent = L.ok + (x.j.id ? ' ' + L.okRef + x.j.id : '');
         try { window.ohTrack && window.ohTrack('generate_lead', { form_language: lang }); } catch (e) {}
         [].slice.call(f.querySelectorAll('input:not([type=hidden])')).forEach(function (i) { i.value = ''; });
-      } else { fail(L.fail); }
+      } else { fail(L.fail + (/github\.io$/.test(location.hostname) ? ' [debug: ' + (x.j && x.j.error || ('HTTP ' + x.r.status)) + '] ' : '')); }
     }).catch(function () { fail(L.net); });
     return false;
   }
