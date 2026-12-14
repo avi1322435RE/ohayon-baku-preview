@@ -236,7 +236,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 <div id="mnav" role="dialog" aria-label="תפריט ניווט" hidden>
 <nav class="mnav" aria-label="תפריט נייד">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:28px">
-<picture><source type="image/avif" srcset="assets/img/logo-light.avif"><source type="image/webp" srcset="assets/img/logo-light.webp"><img src="assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:42px;width:auto"></picture>
+<picture><source type="image/avif" srcset="assets/img/logo-light.avif"><source type="image/webp" srcset="assets/img/logo-light.webp"><img fetchpriority="low" loading="lazy" decoding="async" src="assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:42px;width:auto"></picture>
 <button class="menu-btn" style="display:inline-flex" aria-label="סגירת התפריט" onclick="tm()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <a class="mi" href="index.html"><span class="mi-t">דף הבית</span><span class="mi-e" aria-hidden="true">Home</span></a>
@@ -266,7 +266,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 </header>
 <main id="main" tabindex="-1">
 <section class="ahero" aria-labelledby="ptitle">
-<picture><source type="image/avif" srcset="assets/img/sea-breeze-masterplan.avif"><source type="image/webp" srcset="assets/img/sea-breeze-masterplan.webp"><img class="bg" src="assets/img/sea-breeze-masterplan.jpg" alt="תוכנית האב של Sea Breeze לחוף הים הכספי – הדמיה" fetchpriority="high"></picture><div class="s1"></div><div class="s2"></div>
+<picture><source media="(max-width: 480px)" type="image/avif" srcset="assets/img/sea-breeze-masterplan-m.avif"><source media="(max-width: 480px)" type="image/webp" srcset="assets/img/sea-breeze-masterplan-m.webp"><source type="image/avif" srcset="assets/img/sea-breeze-masterplan.avif"><source type="image/webp" srcset="assets/img/sea-breeze-masterplan.webp"><img class="bg" src="assets/img/sea-breeze-masterplan.jpg" alt="תוכנית האב של Sea Breeze לחוף הים הכספי – הדמיה" fetchpriority="high"></picture><div class="s1"></div><div class="s2"></div>
 <div class="wrap"><div class="in">
 <nav class="crumbs" aria-label="פירורי לחם"><ol><li><a href="index.html">דף הבית</a></li><li><a href="articles.html">מאמרים ומדריכים</a></li><li aria-current="page">באקו: מעיר נפט למטרופולין מודרני</li></ol></nav>
 <div class="eb">היסטוריה ופיתוח עירוני | BAKU DEVELOPMENT</div>
@@ -406,7 +406,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 <footer class="ftr">
 <div class="wrap">
 <div class="ftr-g">
-<div class="ftr-brand"><picture><source type="image/avif" srcset="assets/img/logo-light.avif"><source type="image/webp" srcset="assets/img/logo-light.webp"><img loading="lazy" decoding="async" src="assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:48px;width:auto"></picture><p>השקעות נדל״ן על חוף הים הכספי. עבודה ישירה מול היזם, ליווי אישי בעברית.</p><a href="mailto:ohayon.baku@gmail.com" dir="ltr">ohayon.baku@gmail.com</a></div>
+<div class="ftr-brand"><picture><source type="image/avif" srcset="assets/img/logo-light.avif"><source type="image/webp" srcset="assets/img/logo-light.webp"><img fetchpriority="low" loading="lazy" decoding="async" src="assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:48px;width:auto"></picture><p>השקעות נדל״ן על חוף הים הכספי. עבודה ישירה מול היזם, ליווי אישי בעברית.</p><a href="mailto:ohayon.baku@gmail.com" dir="ltr">ohayon.baku@gmail.com</a></div>
 <nav class="ftr-l" aria-label="קישורים">
 <a href="index.html#projects">הפרויקטים</a>
 <a href="articles.html">מאמרים ומדריכים</a>
@@ -450,7 +450,7 @@ var _tm=window.tm;window.tm=function(){var m=document.getElementById('mnav');if(
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var p=document.getElementById('a11y-pan');if(p&&!p.hidden){a11yT();return;}var m=document.getElementById('mnav');if(m&&!m.hidden){m.hidden=true;document.querySelectorAll('.hdr .menu-btn').forEach(function(x){x.setAttribute('aria-expanded','false');});var hb=document.querySelector('.hdr .menu-btn');hb&&hb.focus();}});
 apply();})();</script>
 <!--a11y-v1-->
-<script src="assets/js/lead.js?v=6" defer></script>
+<script src="assets/js/lead.js?v=7" defer></script>
 <!--golive-v1-->
 </body>
 </html>

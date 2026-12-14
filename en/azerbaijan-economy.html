@@ -238,7 +238,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 <div id="mnav" role="dialog" aria-label="Navigation menu" hidden>
 <nav class="mnav" aria-label="Mobile menu">
 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:28px">
-<picture><source type="image/avif" srcset="../assets/img/logo-light.avif"><source type="image/webp" srcset="../assets/img/logo-light.webp"><img src="../assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:42px;width:auto"></picture>
+<picture><source type="image/avif" srcset="../assets/img/logo-light.avif"><source type="image/webp" srcset="../assets/img/logo-light.webp"><img fetchpriority="low" loading="lazy" decoding="async" src="../assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:42px;width:auto"></picture>
 <button class="menu-btn" style="display:inline-flex" aria-label="Close menu" onclick="tm()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <a class="mi" href="index.html"><span class="mi-t">Home</span><span class="mi-e" aria-hidden="true">Home</span></a>
@@ -268,7 +268,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 </header>
 <main id="main" tabindex="-1">
 <section class="ahero" aria-labelledby="ptitle">
-<picture><source type="image/avif" srcset="../assets/img/articles/a10.avif"><source type="image/webp" srcset="../assets/img/articles/a10.webp"><img class="bg" src="../assets/img/articles/a10.jpg" alt="" fetchpriority="high"></picture><div class="s1"></div><div class="s2"></div>
+<picture><source media="(max-width: 480px)" type="image/avif" srcset="../assets/img/articles/a10-m.avif"><source media="(max-width: 480px)" type="image/webp" srcset="../assets/img/articles/a10-m.webp"><source type="image/avif" srcset="../assets/img/articles/a10.avif"><source type="image/webp" srcset="../assets/img/articles/a10.webp"><img class="bg" src="../assets/img/articles/a10.jpg" alt="" fetchpriority="high"></picture><div class="s1"></div><div class="s2"></div>
 <div class="wrap"><div class="in">
 <nav class="crumbs" aria-label="Breadcrumbs"><ol><li><a href="index.html">Home</a></li><li><a href="articles.html">Articles & Guides</a></li><li aria-current="page">The Economy of Azerbaijan: Energy, Infrastructure and Opportunities</li></ol></nav>
 <div class="eb">Article 10 of 15 · Economy</div>
@@ -315,7 +315,7 @@ html.a11y-noanim .rv,html.a11y-noanim .up,html.a11y-noanim .hero-img{opacity:1!i
 <footer class="ftr">
 <div class="wrap">
 <div class="ftr-g">
-<div class="ftr-brand"><picture><source type="image/avif" srcset="../assets/img/logo-light.avif"><source type="image/webp" srcset="../assets/img/logo-light.webp"><img loading="lazy" decoding="async" src="../assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:48px;width:auto"></picture><p>Real estate investment on the Caspian coast. Direct with the developer, with personal guidance.</p><a href="mailto:ohayon.baku@gmail.com" dir="ltr">ohayon.baku@gmail.com</a></div>
+<div class="ftr-brand"><picture><source type="image/avif" srcset="../assets/img/logo-light.avif"><source type="image/webp" srcset="../assets/img/logo-light.webp"><img fetchpriority="low" loading="lazy" decoding="async" src="../assets/img/logo-light.png" width="600" height="171" alt="OHAYON PROPERTIES | BAKU" style="height:48px;width:auto"></picture><p>Real estate investment on the Caspian coast. Direct with the developer, with personal guidance.</p><a href="mailto:ohayon.baku@gmail.com" dir="ltr">ohayon.baku@gmail.com</a></div>
 <nav class="ftr-l" aria-label="Links">
 <a href="index.html#projects">Projects</a>
 <a href="articles.html">Articles &amp; Guides</a>
@@ -359,7 +359,7 @@ var _tm=window.tm;window.tm=function(){var m=document.getElementById('mnav');if(
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var p=document.getElementById('a11y-pan');if(p&&!p.hidden){a11yT();return;}var m=document.getElementById('mnav');if(m&&!m.hidden){m.hidden=true;document.querySelectorAll('.hdr .menu-btn').forEach(function(x){x.setAttribute('aria-expanded','false');});var hb=document.querySelector('.hdr .menu-btn');hb&&hb.focus();}});
 apply();})();</script>
 <!--a11y-v1-->
-<script src="../assets/js/lead.js?v=6" defer></script>
+<script src="../assets/js/lead.js?v=7" defer></script>
 <!--golive-v1-->
 </body>
 </html>
